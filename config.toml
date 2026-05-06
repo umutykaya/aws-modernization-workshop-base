@@ -1,11 +1,11 @@
 baseURL = "/"
-languageCode = "en-US"
+locale = "en-US"
 defaultContentLanguage = "en"
 title = "AWS Modernization Workshop Sample"
 theme = "hugo-theme-learn"
 metaDataFormat = "yaml"
 defaultContentLanguageInSubdir= "false"
-uglyurls = "true"
+uglyurls = "false"
 enableEmoji = true
 
 [params]
@@ -54,7 +54,7 @@ home = [ "HTML", "RSS", "JSON"]
 [Languages.en]
 title = "English"
 weight = 1
-languageName = "English"
+label = "English"
 
 
 [[menu.shortcuts]] 
